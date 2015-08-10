@@ -4,6 +4,7 @@ This page contains native API functions for accessing UART of beaglebone black. 
 
 ###UART API functions description
 1. **int uartOpen(unsigned int device, unsigned int bdrate)** : This takes device number and baud rate as input and opens uart deivce with specified baud rate and returns the file descriptor.
+
 ***Note :*** There are currently only these baud rates possible.
 <pre>
 <code>
