@@ -1,6 +1,6 @@
 #BBBAndroidHAL
 
-Base native code was downloaded from [packpub](https://www.packtpub.com/books/content/support) website. This base code was developed by [Andrew Henderson](https://icculus.org/~hendersa/).
+Base native code was downloaded from [packtpub](https://www.packtpub.com/books/content/support) website. This base code was developed by [Andrew Henderson](https://icculus.org/~hendersa/).
 
 ###Simple steps for making Android App using BBBAndroidHAL
 1. Create a new Android project in eclipse.
