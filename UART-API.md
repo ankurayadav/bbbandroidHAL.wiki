@@ -1,6 +1,6 @@
 #UART API
 
-This page contains native API functions for accessing UART of beaglebone black. Code of this API can be found in [uart.c](https://github.com/ankurayadav/bbbandroidHAL/blob/master/jni/uart.c). Sample JNI wrapper functions can be found [here](https://github.com/ankurayadav/bbbandroidHAL/blob/master/jni/jni_wrapper.c#L348).
+This page contains native API functions for accessing UART of beaglebone black. Code of this API can be found in [uart.c](https://github.com/ankurayadav/bbbandroidHAL/blob/master/jni/uart.c). Sample JNI wrapper functions can be found [here](https://github.com/ankurayadav/bbbandroidHAL/blob/master/jni/jni_wrapper.c#L394).
 
 ###UART API functions description
 1. **int uartOpen(unsigned int device, unsigned int bdrate)** : This takes device number and baud rate as input and opens uart deivce with specified baud rate and returns the file descriptor.
