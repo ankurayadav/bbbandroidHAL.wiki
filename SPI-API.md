@@ -1,6 +1,6 @@
 #SPI API
 
-This page contains native API functions for accessing SPI of beaglebone black. Code of this API can be found in [spi.c](https://github.com/ankurayadav/bbbandroidHAL/blob/master/jni/spi.c). Sample JNI wrapper functions can be found [here]().
+This page contains native API functions for accessing SPI of beaglebone black. Code of this API can be found in [spi.c](https://github.com/ankurayadav/bbbandroidHAL/blob/master/jni/spi.c). Sample JNI wrapper functions can be found [here](https://github.com/ankurayadav/bbbandroidHAL/blob/master/jni/jni_wrapper.c#L348).
 
 ###SPI API functions description
 1. **int spiOpen(unsigned int bus, unsigned int device, uint32_t speed, uint8_t mode, uint8_t bpw)** : This function takes input bus number, device number, speed of device, mode of device and bits per word for the device and internally opens the file and sets speed mode and bits per word for the device and then returns the file descriptor.
