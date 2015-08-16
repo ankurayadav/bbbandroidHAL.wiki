@@ -1,6 +1,6 @@
 #USB API
 
-This page contains native API functions for accessing USB of beaglebone black. Code of this API can be found in [usb.c](https://github.com/ankurayadav/bbbandroidHAL/blob/master/jni/usb.c). Sample JNI wrapper functions can be found [here](https://github.com/ankurayadav/bbbandroidHAL/blob/master/jni/jni_wrapper.c#L508).
+This page contains native API functions for accessing USB of beaglebone black. Code of this API can be found in [usb.c](https://github.com/ankurayadav/bbbandroidHAL/blob/master/jni/usb.c). Sample JNI wrapper functions can be found [here](https://github.com/ankurayadav/bbbandroidHAL/blob/master/jni/jni_wrapper.c#L554).
 ***Note :*** _This API using libusb library. It is only to demonstrate how libusb can be used, it does not contain all functionalities of libusb. _
 
 ###CAN API functions description
