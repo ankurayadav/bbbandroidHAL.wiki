@@ -1,6 +1,6 @@
 #CAN API
 
-This page contains native API functions for accessing CAN of beaglebone black. Code of this API can be found in [can.c](https://github.com/ankurayadav/bbbandroidHAL/blob/master/jni/can.c). Sample JNI wrapper functions can be found [here](https://github.com/ankurayadav/bbbandroidHAL/blob/master/jni/jni_wrapper.c#L430).
+This page contains native API functions for accessing CAN of beaglebone black. Code of this API can be found in [can.c](https://github.com/ankurayadav/bbbandroidHAL/blob/master/jni/can.c). Sample JNI wrapper functions can be found [here](https://github.com/ankurayadav/bbbandroidHAL/blob/master/jni/jni_wrapper.c#L394).
 
 ###CAN API functions description
 1. **int canOpenRaw(const char *port)** : This function takes port string as input and returns the file descriptor. If it fails then it returns -1.
