@@ -1,6 +1,7 @@
 #UART API
 
 This page contains native API functions for accessing UART of beaglebone black. Code of this API can be found in [uart.c](https://github.com/ankurayadav/bbbandroidHAL/blob/master/jni/uart.c). Sample JNI wrapper functions can be found [here](https://github.com/ankurayadav/bbbandroidHAL/blob/master/jni/jni_wrapper.c#L394).
+Sample application for UART can be found [here](https://github.com/ankurayadav/demoapps-bbbandroid/tree/master/app06-uart)
 
 ###UART API functions description
 1. **int uartOpen(unsigned int device, unsigned int bdrate)** : This takes device number and baud rate as input and opens uart deivce with specified baud rate and returns the file descriptor.
@@ -44,6 +45,35 @@ switch(baudrate)
 	}
 </code>
 </pre>
+
+_Example :_
+<pre><code>
+int uartFD = uartOpen(4, 9600); // It opens uart 4 with baud rate 9600 and returns a file descriptor to access it.
+</pre></code>
+
 2. **int uartWrite(int uartFD, int length, unsigned char *bytes)** : This function takes file descriptor, length of data bytes to be transferred and pointer to the array of bytes to be transferred as input and sends it using write system call. It returns 0 if successful and -1 if it fails.
+
+_Example :_
+<pre><code>
+EditText et = (EditText)findViewById(R.id.editText1);
+byte[] send =  et.getText().toString().getBytes();
+int ret = uartWrite(uartFD, send.length+1,send); // It writes array of send bytes via uart.
+</pre></code>
+
 3. **int uartRead(int uartFD, int length, unsigned char *bytes)** : This functions takes file descriptor, length of data bytes to be received and pointer to array to store the bytes received as input and reads data from UART using read system call. It returns 0 if successful and -1 if it fails.
+
+_Example :_
+<pre><code>
+byte[] temp = new byte[2];
+int ret = uartRead(uartFD, 1, temp); // It reads 1 byte of data in temp via uart.
+</pre></code>
+
 4. **void uartClose(int uartFD)** : This function is used to close UART file descriptor.
+
+_Example :_
+<pre><code>
+uartClose(uartFD); // It closes uart file descriptor.
+</pre></code>
+
+###Screenshot of UART android application
+![UART app](https://github.com/ankurayadav/demoapps-bbbandroid/blob/master/app06-uart/uart.png?raw=true)
