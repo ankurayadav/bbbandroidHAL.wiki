@@ -17,7 +17,7 @@ int canFD = canOpenRaw(port); // This code opens vcan0 and returns a file descri
 _Example :_
 <pre><code>
 byte[] receive;
-receive = canReadBytes(canFD, length); // This code reads bytes from the opened devices and returns the      //pointer to the array of data bytes read. 
+receive = canReadBytes(canFD, length); // This code reads bytes from the opened devices and returns the pointer to the array of data bytes read. 
 </pre></code>
 
 3. **int canSendBytes(int canFD, unsigned int no_bytes, unsigned char data[])** : This function takes can file descriptor, number of bytes and array of data to be transferred as input and writes given number of bytes of data from data buffer. It returns number of bytes successfully written to CAN device. 
