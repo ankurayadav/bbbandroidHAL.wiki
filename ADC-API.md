@@ -1,6 +1,12 @@
 #ADC API
 
 This page contains native API functions for accessing ADCs of beaglebone black. Code of this API can be found in [adc.c](https://github.com/ankurayadav/bbbandroidHAL/blob/master/jni/adc.c). Sample JNI wrapper functions can be found [here](https://github.com/ankurayadav/bbbandroidHAL/blob/master/jni/jni_wrapper.c#L202).
+Sample application for ADC can be found [here](https://github.com/ankurayadav/demoapps-bbbandroid/tree/master/app03-adc)
 
 ###ADC API functions description
 1. **uint32_t readADC(unsigned int channel)** : It takes ADC channel number as the input and reads its value using file system access and then returns its value.
+
+_Example :_
+<pre><code>
+int value = readADC(5); //This code reads raw voltage value from adc channel 5.
+</pre></code>
