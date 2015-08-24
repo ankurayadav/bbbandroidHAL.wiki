@@ -10,3 +10,5 @@ _Example :_
 <pre><code>
 int value = readADC(5); //This code reads raw voltage value from adc channel 5.
 </pre></code>
+
+**Video Demonstration :** [![ADC app](http://img.youtube.com/vi/4AzY9mARTng/0.jpg)](https://www.youtube.com/watch?v=4AzY9mARTng)
