@@ -68,3 +68,5 @@ _Example :_
 <pre><code>
 int runcheck = pwmRunCheck(0); // It it used to check if channel 0 is running.
 </pre></code>
+
+**Video Demonstration :** [![ADC app](http://img.youtube.com/vi/1oUMLgDW4mQ/0.jpg)](https://www.youtube.com/watch?v=1oUMLgDW4mQ)
