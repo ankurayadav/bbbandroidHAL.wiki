@@ -13,4 +13,4 @@ Base native code was downloaded from [packtpub](https://www.packtpub.com/books/c
 
 **Note :** If you want to use only few features of BBBAndroidHAL and do not want to compile all the necessary code then you will have to delete those files, and delete there references from Android.mk, bbbandroidHAL.h and jni_wrapper.h
 
-Youtube videos can be found [![here](http://img.youtube.com/vi/3A9nzUyZhK0/0.jpg)](https://www.youtube.com/watch?v=3A9nzUyZhK0&list=PLDNV7JsQ-z7qSjSL-pHxOOhNqTjHKsa9R).
+Youtube videos can be found here.[![bbbandroidHAL](http://img.youtube.com/vi/3A9nzUyZhK0/0.jpg)](https://www.youtube.com/watch?v=3A9nzUyZhK0&list=PLDNV7JsQ-z7qSjSL-pHxOOhNqTjHKsa9R)
