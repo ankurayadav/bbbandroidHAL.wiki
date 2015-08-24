@@ -39,4 +39,4 @@ canClose(canFD); //This code is used to close the file descriptor of can device.
 ###Screenshot of CAN android application
 ![CAN app](https://github.com/ankurayadav/demoapps-bbbandroid/blob/master/app07-can/can.png?raw=true)
 
-**Video Demonstration :** [![ADC app](http://img.youtube.com/vi/OmDzoUVwoxU/0.jpg)](https://www.youtube.com/watch?v=OmDzoUVwoxU)
+**Video Demonstration :** [![CAN app](http://img.youtube.com/vi/OmDzoUVwoxU/0.jpg)](https://www.youtube.com/watch?v=OmDzoUVwoxU)
