@@ -77,3 +77,5 @@ uartClose(uartFD); // It closes uart file descriptor.
 
 ###Screenshot of UART android application
 ![UART app](https://github.com/ankurayadav/demoapps-bbbandroid/blob/master/app06-uart/uart.png?raw=true)
+
+**Video Demonstration :** [![UART app](http://img.youtube.com/vi/6DGdhwKY94Q/0.jpg)](https://www.youtube.com/watch?v=6DGdhwKY94Q)
