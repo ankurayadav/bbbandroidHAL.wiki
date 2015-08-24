@@ -32,4 +32,4 @@ _Example :_
 closeGPIO(); // This code is used to close GPIO file descriptor.
 </pre></code>
 
-**Video Demonstration :** [![ADC app](http://img.youtube.com/vi/kClZ9tXeJV4/0.jpg)](https://www.youtube.com/watch?v=kClZ9tXeJV4)
+**Video Demonstration :** [![GPIO app](http://img.youtube.com/vi/kClZ9tXeJV4/0.jpg)](https://www.youtube.com/watch?v=kClZ9tXeJV4)
