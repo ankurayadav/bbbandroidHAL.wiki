@@ -64,3 +64,5 @@ i2cClose(int i2cFD); // It closes i2c file descriptor.
 
 ###Screenshot of I2C android application
 ![I2C app](https://github.com/ankurayadav/demoapps-bbbandroid/blob/master/app04-i2c/i2c.png?raw=true)
+
+**Video Demonstration :** [![ADC app](http://img.youtube.com/vi/_ufNnegz7o0/0.jpg)](https://www.youtube.com/watch?v=_ufNnegz7o0)
