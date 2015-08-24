@@ -81,4 +81,4 @@ spiClose(spiFD); // It closes spi file descriptor.
 ###Screenshot of SPI android application
 ![SPI app](https://github.com/ankurayadav/demoapps-bbbandroid/blob/master/app05-spi/spi.png?raw=true)
 
-**Video Demonstration :** [![ADC app](http://img.youtube.com/vi/bFsVEXifu3M/0.jpg)](https://www.youtube.com/watch?v=bFsVEXifu3M)
+**Video Demonstration :** [![SPI app](http://img.youtube.com/vi/bFsVEXifu3M/0.jpg)](https://www.youtube.com/watch?v=bFsVEXifu3M)
