@@ -31,4 +31,4 @@ usbClose(); // It closes usb session.
 ###Screenshot of USB android application
 ![USB app](https://github.com/ankurayadav/demoapps-bbbandroid/blob/master/app08-usb/usb.png?raw=true)
 
-**Video Demonstration :** [![USB app](http://img.youtube.com/vi/bFsVEXifu3M/0.jpg)](https://www.youtube.com/watch?v=bFsVEXifu3M)
+**Video Demonstration :** [![USB app](http://img.youtube.com/vi/VcHFwHR4yEY/0.jpg)](https://www.youtube.com/watch?v=VcHFwHR4yEY)
