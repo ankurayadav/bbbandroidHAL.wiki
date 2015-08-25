@@ -8,7 +8,7 @@ Sample application for ADC can be found [here](https://github.com/ankurayadav/de
 
 **_Returns_** : If successful then value of ADC channel is returned and if it fails then -1 is returned.
 
-_Example :_
+**_Example_** : 
 <pre><code>
 int value = readADC(5); //This code reads raw voltage value from adc channel 5.
 </pre></code>
