@@ -6,6 +6,8 @@ Sample application for CAN can be found [here](https://github.com/ankurayadav/de
 ###CAN API functions description
 1. **int canOpenRaw(const char *port)** : This function takes port string as input and returns the file descriptor. If it fails then it returns -1.
 
+**_Returns_** : If successful then CAN file descriptor after opening socket is returned and if it fails then -1 is returned.
+
 _Example :_
 <pre><code>
 String port = "vcan0";
@@ -14,13 +16,17 @@ int canFD = canOpenRaw(port); // This code opens vcan0 and returns a file descri
 
 2. **unsigned char* canReadBytes(int fd, int *length)** : This functions takes file descriptor and length variable to store length of bytes read as input and returns the pointer to the array of data bytes read. If no data is read then NULL pointer is returned.
 
+**_Returns_** : The pointer to the array of data bytes read. If no data is read then NULL pointer is returned.
+
 _Example :_
 <pre><code>
 byte[] receive;
 receive = canReadBytes(canFD, length); // This code reads bytes from the opened devices and returns the pointer to the array of data bytes read. 
 </pre></code>
 
-3. **int canSendBytes(int canFD, unsigned int no_bytes, unsigned char data[])** : This function takes can file descriptor, number of bytes and array of data to be transferred as input and writes given number of bytes of data from data buffer. It returns number of bytes successfully written to CAN device. 
+3. **int canSendBytes(int canFD, unsigned int no_bytes, unsigned char data[])** : This function takes can file descriptor, number of bytes and array of data to be transferred as input and writes given number of bytes of data from data buffer. It returns number of bytes successfully written to CAN device.
+
+**_Returns_** : number of bytes successfully written to CAN device.
 
 _Example :_
 <pre><code>
