@@ -38,4 +38,7 @@ writeGPIO(9, 11, 1); // This code is used to write GPIO bit to 1 on 11 pin of P9
 closeGPIO(); // This code is used to close GPIO file descriptor.
 </pre></code>
 
+###Screenshot of GPIO android application
+![GPIO app](https://github.com/ankurayadav/demoapps-bbbandroid/blob/master/app01-gpio/gpio.png?raw=true)
+
 **Video Demonstration :** [![GPIO app](http://img.youtube.com/vi/kClZ9tXeJV4/0.jpg)](https://www.youtube.com/watch?v=kClZ9tXeJV4)
