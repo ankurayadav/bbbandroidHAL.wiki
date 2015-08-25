@@ -7,14 +7,18 @@ Sample application for USB can be found [here](https://github.com/ankurayadav/de
 ###CAN API functions description
 1. **ssize_t usbInit()** : It creates USB session and gets number of USB devices attached and then returns number of USB devices attached.
 
-_Example :_
+**_Returns_** : If successful then number of USB devices attached is returned and if it fails then -1 is returned.
+
+**_Example_** :
 <pre><code>
 int count = usbInit(); // It creates USB session and returns number of usb devices attached.
 </pre></code>
 
 2. **int usbGetDevices(int ids[][8], unsigned char strings[][3][256])** : This function takes one 2D array to store IDs (bus, device, manufacturer and vendor) for each USB device and one 3D array to store path, manufacturer descriptor and vendor descriptor. It returns 0 if successful and -1 if it fails. It is only to demonstrate and develop lsusb kind of app. Similar functions can be made using libusb for other functionalities of USB.
 
-_Example :_
+**_Returns_** : 0 if successful and -1 if it fails.
+
+**_Example_** :
 <pre><code>
 int ids[][] = new int[count][8];
 byte strings[][][] = new byte[count][3][256];		
@@ -23,7 +27,7 @@ int ret = usbGetDevices(ids, strings); // It stores usb ids in ids array and des
 
 3. **void usbClose()** : This function is used to close USB devices.
 
-_Example :_
+**_Example_** :
 <pre><code>
 usbClose(); // It closes usb session.
 </pre></code>
