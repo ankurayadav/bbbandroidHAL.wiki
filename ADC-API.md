@@ -6,7 +6,7 @@ Sample application for ADC can be found [here](https://github.com/ankurayadav/de
 ###ADC API functions description
 1. **uint32_t readADC(unsigned int channel)** : It takes ADC channel number as the input and reads its value using file system access and then returns its value.
 
-_Returns_ : If successful then value of ADC channel is returned and if it fails then -1 is returned.
+**_Returns_** : If successful then value of ADC channel is returned and if it fails then -1 is returned.
 
 _Example :_
 <pre><code>
