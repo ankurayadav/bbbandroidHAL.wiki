@@ -87,4 +87,7 @@ int ret = pwmStop(0); // It stops pwm channel 0.
 int runcheck = pwmRunCheck(0); // It it used to check if channel 0 is running.
 </pre></code>
 
+###Screenshot of PWM android application
+![PWM app](https://github.com/ankurayadav/demoapps-bbbandroid/blob/master/app02-pwm/pwm.png?raw=true)
+
 **Video Demonstration :** [![PWM app](http://img.youtube.com/vi/1oUMLgDW4mQ/0.jpg)](https://www.youtube.com/watch?v=1oUMLgDW4mQ)
