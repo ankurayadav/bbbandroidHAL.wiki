@@ -6,6 +6,8 @@ Sample application for UART can be found [here](https://github.com/ankurayadav/d
 ###UART API functions description
 1. **int uartOpen(unsigned int device, unsigned int bdrate)** : This takes device number and baud rate as input and opens uart deivce with specified baud rate and returns the file descriptor.
 
+**_Returns_** : If successful then UART file descriptor is returned and if it fails then -1 is returned.
+
 ***Note :*** There are currently only these baud rates possible.
 <pre>
 <code>
@@ -46,14 +48,16 @@ switch(baudrate)
 </code>
 </pre>
 
-_Example :_
+**_Example_** :
 <pre><code>
 int uartFD = uartOpen(4, 9600); // It opens uart 4 with baud rate 9600 and returns a file descriptor to access it.
 </pre></code>
 
 2. **int uartWrite(int uartFD, int length, unsigned char *bytes)** : This function takes file descriptor, length of data bytes to be transferred and pointer to the array of bytes to be transferred as input and sends it using write system call. It returns 0 if successful and -1 if it fails.
 
-_Example :_
+**_Returns_** : 0 if successful and -1 if it fails.
+
+**_Example_** :
 <pre><code>
 EditText et = (EditText)findViewById(R.id.editText1);
 byte[] send =  et.getText().toString().getBytes();
@@ -62,7 +66,9 @@ int ret = uartWrite(uartFD, send.length+1,send); // It writes array of send byte
 
 3. **int uartRead(int uartFD, int length, unsigned char *bytes)** : This functions takes file descriptor, length of data bytes to be received and pointer to array to store the bytes received as input and reads data from UART using read system call. It returns 0 if successful and -1 if it fails.
 
-_Example :_
+**_Returns_** : 0 if successful and -1 if it fails.
+
+**_Example_** :
 <pre><code>
 byte[] temp = new byte[2];
 int ret = uartRead(uartFD, 1, temp); // It reads 1 byte of data in temp via uart.
@@ -70,7 +76,7 @@ int ret = uartRead(uartFD, 1, temp); // It reads 1 byte of data in temp via uart
 
 4. **void uartClose(int uartFD)** : This function is used to close UART file descriptor.
 
-_Example :_
+**_Example_** :
 <pre><code>
 uartClose(uartFD); // It closes uart file descriptor.
 </pre></code>
