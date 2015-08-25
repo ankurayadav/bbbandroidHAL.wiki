@@ -13,4 +13,7 @@ Sample application for ADC can be found [here](https://github.com/ankurayadav/de
 int value = readADC(5); //This code reads raw voltage value from adc channel 5.
 </pre></code>
 
+###Screenshot of ADC android application
+![ADC app](https://github.com/ankurayadav/demoapps-bbbandroid/blob/master/app03-adc/adc.png?raw=true)
+
 **Video Demonstration :** [![ADC app](http://img.youtube.com/vi/4AzY9mARTng/0.jpg)](https://www.youtube.com/watch?v=4AzY9mARTng)
