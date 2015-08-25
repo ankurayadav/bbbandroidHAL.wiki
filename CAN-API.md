@@ -8,7 +8,7 @@ Sample application for CAN can be found [here](https://github.com/ankurayadav/de
 
 **_Returns_** : If successful then CAN file descriptor after opening socket is returned and if it fails then -1 is returned.
 
-_Example :_
+**_Example_** : 
 <pre><code>
 String port = "vcan0";
 int canFD = canOpenRaw(port); // This code opens vcan0 and returns a file descriptor to access it.
@@ -18,7 +18,7 @@ int canFD = canOpenRaw(port); // This code opens vcan0 and returns a file descri
 
 **_Returns_** : The pointer to the array of data bytes read. If no data is read then NULL pointer is returned.
 
-_Example :_
+**_Example_** : 
 <pre><code>
 byte[] receive;
 receive = canReadBytes(canFD, length); // This code reads bytes from the opened devices and returns the pointer to the array of data bytes read. 
@@ -28,7 +28,7 @@ receive = canReadBytes(canFD, length); // This code reads bytes from the opened 
 
 **_Returns_** : number of bytes successfully written to CAN device.
 
-_Example :_
+**_Example_** : 
 <pre><code>
 EditText et = (EditText)findViewById(R.id.editText1);
 byte[] send =  et.getText().toString().getBytes();
@@ -37,7 +37,7 @@ int ret = canSendBytes(canFD, length, send); // This code is used to send bytes 
 
 4. **void canClose(int canFD)** : This function is used to close CAN file descriptor.
 
-_Example :_
+**_Example_** : 
 <pre><code>
 canClose(canFD); //This code is used to close the file descriptor of can device.
 </pre></code>
