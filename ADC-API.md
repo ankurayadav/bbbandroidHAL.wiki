@@ -4,7 +4,7 @@ This page contains native API functions for accessing ADCs of beaglebone black. 
 Sample application for ADC can be found [here](https://github.com/ankurayadav/demoapps-bbbandroid/tree/master/app03-adc)
 
 ###ADC API functions description
-1. **int readADC(const unsigned int channel)** : It takes ADC channel number as the input and reads its value using file system access and then returns its value.
+1. **int readADC(const uint8_t channel)** : It takes ADC channel number as the input and reads its value using file system access and then returns its value.
 
 **_Returns_** : If successful then value of ADC channel is returned and if it fails then -1 is returned.
 
